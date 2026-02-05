@@ -1,0 +1,525 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E00000010000000000000001 /* QuranApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000001 /* QuranApp.swift */; };
+		E00000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000002 /* ContentView.swift */; };
+		E00000010000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000003 /* Assets.xcassets */; };
+		E00000010000000000000004 /* Verse.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000004 /* Verse.swift */; };
+		E00000010000000000000005 /* Surah.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000005 /* Surah.swift */; };
+		E00000010000000000000006 /* Page.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000006 /* Page.swift */; };
+		E00000010000000000000007 /* QuranData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000007 /* QuranData.swift */; };
+		E00000010000000000000008 /* QuranPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000008 /* QuranPageViewController.swift */; };
+		E00000010000000000000009 /* SinglePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000009 /* SinglePageView.swift */; };
+		E00000010000000000000010 /* QuranTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000010 /* QuranTextView.swift */; };
+		E00000010000000000000011 /* VerseActionBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000011 /* VerseActionBar.swift */; };
+		E00000010000000000000012 /* SurahIndexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000012 /* SurahIndexView.swift */; };
+		E00000010000000000000013 /* JuzIndexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000013 /* JuzIndexView.swift */; };
+		E00000010000000000000014 /* PageJumpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000014 /* PageJumpView.swift */; };
+		E00000010000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000015 /* SettingsView.swift */; };
+		E00000010000000000000016 /* QuranViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000016 /* QuranViewModel.swift */; };
+		E00000010000000000000017 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000017 /* SettingsViewModel.swift */; };
+		E00000010000000000000018 /* ArabicTextHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000018 /* ArabicTextHelper.swift */; };
+		E00000010000000000000019 /* FontManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000019 /* FontManager.swift */; };
+		E00000010000000000000020 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000020 /* Color+Theme.swift */; };
+		E00000010000000000000021 /* quran_text.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000021 /* quran_text.json */; };
+		E00000010000000000000022 /* surah_metadata.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000022 /* surah_metadata.json */; };
+		E00000010000000000000023 /* page_mapping.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000023 /* page_mapping.json */; };
+		E00000010000000000000024 /* KFGQPC Uthmanic Script HAFS Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000024 /* KFGQPC Uthmanic Script HAFS Regular.otf */; };
+		E00000010000000000000025 /* NotoNastaliqUrdu-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000025 /* NotoNastaliqUrdu-Regular.ttf */; };
+		E00000010000000000000026 /* quran_text_indopak.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000026 /* quran_text_indopak.json */; };
+		E00000010000000000000027 /* quran_text_indopak_15line.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000027 /* quran_text_indopak_15line.json */; };
+		E00000010000000000000028 /* page_mapping_indopak_16line.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000028 /* page_mapping_indopak_16line.json */; };
+		E00000010000000000000029 /* page_mapping_indopak_15line.json in Resources */ = {isa = PBXBuildFile; fileRef = E00000020000000000000029 /* page_mapping_indopak_15line.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E00000030000000000000001 /* QuranApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuranApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E00000020000000000000001 /* QuranApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranApp.swift; sourceTree = "<group>"; };
+		E00000020000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E00000020000000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E00000020000000000000004 /* Verse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Verse.swift; sourceTree = "<group>"; };
+		E00000020000000000000005 /* Surah.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Surah.swift; sourceTree = "<group>"; };
+		E00000020000000000000006 /* Page.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Page.swift; sourceTree = "<group>"; };
+		E00000020000000000000007 /* QuranData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranData.swift; sourceTree = "<group>"; };
+		E00000020000000000000008 /* QuranPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranPageViewController.swift; sourceTree = "<group>"; };
+		E00000020000000000000009 /* SinglePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SinglePageView.swift; sourceTree = "<group>"; };
+		E00000020000000000000010 /* QuranTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranTextView.swift; sourceTree = "<group>"; };
+		E00000020000000000000011 /* VerseActionBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerseActionBar.swift; sourceTree = "<group>"; };
+		E00000020000000000000012 /* SurahIndexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurahIndexView.swift; sourceTree = "<group>"; };
+		E00000020000000000000013 /* JuzIndexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JuzIndexView.swift; sourceTree = "<group>"; };
+		E00000020000000000000014 /* PageJumpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageJumpView.swift; sourceTree = "<group>"; };
+		E00000020000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E00000020000000000000016 /* QuranViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuranViewModel.swift; sourceTree = "<group>"; };
+		E00000020000000000000017 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		E00000020000000000000018 /* ArabicTextHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArabicTextHelper.swift; sourceTree = "<group>"; };
+		E00000020000000000000019 /* FontManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontManager.swift; sourceTree = "<group>"; };
+		E00000020000000000000020 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		E00000020000000000000021 /* quran_text.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = quran_text.json; sourceTree = "<group>"; };
+		E00000020000000000000022 /* surah_metadata.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = surah_metadata.json; sourceTree = "<group>"; };
+		E00000020000000000000023 /* page_mapping.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = page_mapping.json; sourceTree = "<group>"; };
+		E00000020000000000000024 /* KFGQPC Uthmanic Script HAFS Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "KFGQPC Uthmanic Script HAFS Regular.otf"; sourceTree = "<group>"; };
+		E00000020000000000000025 /* NotoNastaliqUrdu-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoNastaliqUrdu-Regular.ttf"; sourceTree = "<group>"; };
+		E00000020000000000000026 /* quran_text_indopak.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = quran_text_indopak.json; sourceTree = "<group>"; };
+		E00000020000000000000027 /* quran_text_indopak_15line.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = quran_text_indopak_15line.json; sourceTree = "<group>"; };
+		E00000020000000000000028 /* page_mapping_indopak_16line.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = page_mapping_indopak_16line.json; sourceTree = "<group>"; };
+		E00000020000000000000029 /* page_mapping_indopak_15line.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = page_mapping_indopak_15line.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E00000040000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E00000050000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				E00000050000000000000002 /* QuranApp */,
+				E00000050000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E00000050000000000000002 /* QuranApp */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000001 /* QuranApp.swift */,
+				E00000050000000000000004 /* Models */,
+				E00000050000000000000005 /* Views */,
+				E00000050000000000000009 /* ViewModels */,
+				E00000050000000000000010 /* Utilities */,
+				E00000050000000000000011 /* Extensions */,
+				E00000050000000000000012 /* Resources */,
+				E00000020000000000000003 /* Assets.xcassets */,
+			);
+			path = QuranApp;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E00000030000000000000001 /* QuranApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000004 /* Verse.swift */,
+				E00000020000000000000005 /* Surah.swift */,
+				E00000020000000000000006 /* Page.swift */,
+				E00000020000000000000007 /* QuranData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000002 /* ContentView.swift */,
+				E00000050000000000000006 /* Reading */,
+				E00000050000000000000007 /* Navigation */,
+				E00000050000000000000008 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000006 /* Reading */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000008 /* QuranPageViewController.swift */,
+				E00000020000000000000009 /* SinglePageView.swift */,
+				E00000020000000000000010 /* QuranTextView.swift */,
+				E00000020000000000000011 /* VerseActionBar.swift */,
+			);
+			path = Reading;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000007 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000012 /* SurahIndexView.swift */,
+				E00000020000000000000013 /* JuzIndexView.swift */,
+				E00000020000000000000014 /* PageJumpView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000008 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000015 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000009 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000016 /* QuranViewModel.swift */,
+				E00000020000000000000017 /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000010 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000018 /* ArabicTextHelper.swift */,
+				E00000020000000000000019 /* FontManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000011 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000020 /* Color+Theme.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000012 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000021 /* quran_text.json */,
+				E00000020000000000000026 /* quran_text_indopak.json */,
+				E00000020000000000000027 /* quran_text_indopak_15line.json */,
+				E00000020000000000000022 /* surah_metadata.json */,
+				E00000020000000000000023 /* page_mapping.json */,
+				E00000020000000000000028 /* page_mapping_indopak_16line.json */,
+				E00000020000000000000029 /* page_mapping_indopak_15line.json */,
+				E00000050000000000000013 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E00000050000000000000013 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				E00000020000000000000024 /* KFGQPC Uthmanic Script HAFS Regular.otf */,
+				E00000020000000000000025 /* NotoNastaliqUrdu-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000060000000000000001 /* QuranApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000070000000000000001 /* Build configuration list for PBXNativeTarget "QuranApp" */;
+			buildPhases = (
+				E00000080000000000000001 /* Sources */,
+				E00000040000000000000001 /* Frameworks */,
+				E00000090000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuranApp;
+			productName = QuranApp;
+			productReference = E00000030000000000000001 /* QuranApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E000000A0000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E00000060000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E000000B0000000000000001 /* Build configuration list for PBXProject "QuranApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+			);
+			mainGroup = E00000050000000000000001;
+			productRefGroup = E00000050000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E00000060000000000000001 /* QuranApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E00000090000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E00000010000000000000003 /* Assets.xcassets in Resources */,
+				E00000010000000000000021 /* quran_text.json in Resources */,
+				E00000010000000000000026 /* quran_text_indopak.json in Resources */,
+				E00000010000000000000027 /* quran_text_indopak_15line.json in Resources */,
+				E00000010000000000000022 /* surah_metadata.json in Resources */,
+				E00000010000000000000023 /* page_mapping.json in Resources */,
+				E00000010000000000000028 /* page_mapping_indopak_16line.json in Resources */,
+				E00000010000000000000029 /* page_mapping_indopak_15line.json in Resources */,
+				E00000010000000000000024 /* KFGQPC Uthmanic Script HAFS Regular.otf in Resources */,
+				E00000010000000000000025 /* NotoNastaliqUrdu-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E00000080000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E00000010000000000000001 /* QuranApp.swift in Sources */,
+				E00000010000000000000002 /* ContentView.swift in Sources */,
+				E00000010000000000000004 /* Verse.swift in Sources */,
+				E00000010000000000000005 /* Surah.swift in Sources */,
+				E00000010000000000000006 /* Page.swift in Sources */,
+				E00000010000000000000007 /* QuranData.swift in Sources */,
+				E00000010000000000000008 /* QuranPageViewController.swift in Sources */,
+				E00000010000000000000009 /* SinglePageView.swift in Sources */,
+				E00000010000000000000010 /* QuranTextView.swift in Sources */,
+				E00000010000000000000011 /* VerseActionBar.swift in Sources */,
+				E00000010000000000000012 /* SurahIndexView.swift in Sources */,
+				E00000010000000000000013 /* JuzIndexView.swift in Sources */,
+				E00000010000000000000014 /* PageJumpView.swift in Sources */,
+				E00000010000000000000015 /* SettingsView.swift in Sources */,
+				E00000010000000000000016 /* QuranViewModel.swift in Sources */,
+				E00000010000000000000017 /* SettingsViewModel.swift in Sources */,
+				E00000010000000000000018 /* ArabicTextHelper.swift in Sources */,
+				E00000010000000000000019 /* FontManager.swift in Sources */,
+				E00000010000000000000020 /* Color+Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E000000C0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E000000C0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E000000D0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuranApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Quran";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quranapp.QuranApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E000000D0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = QuranApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Quran";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quranapp.QuranApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E000000B0000000000000001 /* Build configuration list for PBXProject "QuranApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E000000C0000000000000001 /* Debug */,
+				E000000C0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E00000070000000000000001 /* Build configuration list for PBXNativeTarget "QuranApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E000000D0000000000000001 /* Debug */,
+				E000000D0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = E000000A0000000000000001 /* Project object */;
+}

@@ -1,0 +1,8482 @@
+{
+  "1": {
+    "start": {
+      "surah": 1,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 1
+    }
+  },
+  "2": {
+    "start": {
+      "surah": 2,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 8
+    }
+  },
+  "3": {
+    "start": {
+      "surah": 2,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 16
+    }
+  },
+  "4": {
+    "start": {
+      "surah": 2,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 23
+    }
+  },
+  "5": {
+    "start": {
+      "surah": 2,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 30
+    }
+  },
+  "6": {
+    "start": {
+      "surah": 2,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 38
+    }
+  },
+  "7": {
+    "start": {
+      "surah": 2,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 45
+    }
+  },
+  "8": {
+    "start": {
+      "surah": 2,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 52
+    }
+  },
+  "9": {
+    "start": {
+      "surah": 2,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 60
+    }
+  },
+  "10": {
+    "start": {
+      "surah": 2,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 67
+    }
+  },
+  "11": {
+    "start": {
+      "surah": 2,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 74
+    }
+  },
+  "12": {
+    "start": {
+      "surah": 2,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 82
+    }
+  },
+  "13": {
+    "start": {
+      "surah": 2,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 89
+    }
+  },
+  "14": {
+    "start": {
+      "surah": 2,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 96
+    }
+  },
+  "15": {
+    "start": {
+      "surah": 2,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 104
+    }
+  },
+  "16": {
+    "start": {
+      "surah": 2,
+      "ayah": 105
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 111
+    }
+  },
+  "17": {
+    "start": {
+      "surah": 2,
+      "ayah": 112
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 119
+    }
+  },
+  "18": {
+    "start": {
+      "surah": 2,
+      "ayah": 120
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 126
+    }
+  },
+  "19": {
+    "start": {
+      "surah": 2,
+      "ayah": 127
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 133
+    }
+  },
+  "20": {
+    "start": {
+      "surah": 2,
+      "ayah": 134
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 141
+    }
+  },
+  "21": {
+    "start": {
+      "surah": 2,
+      "ayah": 142
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 148
+    }
+  },
+  "22": {
+    "start": {
+      "surah": 2,
+      "ayah": 149
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 155
+    }
+  },
+  "23": {
+    "start": {
+      "surah": 2,
+      "ayah": 156
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 163
+    }
+  },
+  "24": {
+    "start": {
+      "surah": 2,
+      "ayah": 164
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 170
+    }
+  },
+  "25": {
+    "start": {
+      "surah": 2,
+      "ayah": 171
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 177
+    }
+  },
+  "26": {
+    "start": {
+      "surah": 2,
+      "ayah": 178
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 185
+    }
+  },
+  "27": {
+    "start": {
+      "surah": 2,
+      "ayah": 186
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 192
+    }
+  },
+  "28": {
+    "start": {
+      "surah": 2,
+      "ayah": 193
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 199
+    }
+  },
+  "29": {
+    "start": {
+      "surah": 2,
+      "ayah": 200
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 207
+    }
+  },
+  "30": {
+    "start": {
+      "surah": 2,
+      "ayah": 208
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 214
+    }
+  },
+  "31": {
+    "start": {
+      "surah": 2,
+      "ayah": 215
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 221
+    }
+  },
+  "32": {
+    "start": {
+      "surah": 2,
+      "ayah": 222
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 229
+    }
+  },
+  "33": {
+    "start": {
+      "surah": 2,
+      "ayah": 230
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 236
+    }
+  },
+  "34": {
+    "start": {
+      "surah": 2,
+      "ayah": 237
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 244
+    }
+  },
+  "35": {
+    "start": {
+      "surah": 2,
+      "ayah": 245
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 251
+    }
+  },
+  "36": {
+    "start": {
+      "surah": 2,
+      "ayah": 252
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 258
+    }
+  },
+  "37": {
+    "start": {
+      "surah": 2,
+      "ayah": 259
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 266
+    }
+  },
+  "38": {
+    "start": {
+      "surah": 2,
+      "ayah": 267
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 273
+    }
+  },
+  "39": {
+    "start": {
+      "surah": 2,
+      "ayah": 274
+    },
+    "end": {
+      "surah": 2,
+      "ayah": 280
+    }
+  },
+  "40": {
+    "start": {
+      "surah": 2,
+      "ayah": 281
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 2
+    }
+  },
+  "41": {
+    "start": {
+      "surah": 3,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 9
+    }
+  },
+  "42": {
+    "start": {
+      "surah": 3,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 16
+    }
+  },
+  "43": {
+    "start": {
+      "surah": 3,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 24
+    }
+  },
+  "44": {
+    "start": {
+      "surah": 3,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 31
+    }
+  },
+  "45": {
+    "start": {
+      "surah": 3,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 38
+    }
+  },
+  "46": {
+    "start": {
+      "surah": 3,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 46
+    }
+  },
+  "47": {
+    "start": {
+      "surah": 3,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 53
+    }
+  },
+  "48": {
+    "start": {
+      "surah": 3,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 60
+    }
+  },
+  "49": {
+    "start": {
+      "surah": 3,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 68
+    }
+  },
+  "50": {
+    "start": {
+      "surah": 3,
+      "ayah": 69
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 75
+    }
+  },
+  "51": {
+    "start": {
+      "surah": 3,
+      "ayah": 76
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 83
+    }
+  },
+  "52": {
+    "start": {
+      "surah": 3,
+      "ayah": 84
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 90
+    }
+  },
+  "53": {
+    "start": {
+      "surah": 3,
+      "ayah": 91
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 97
+    }
+  },
+  "54": {
+    "start": {
+      "surah": 3,
+      "ayah": 98
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 105
+    }
+  },
+  "55": {
+    "start": {
+      "surah": 3,
+      "ayah": 106
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 112
+    }
+  },
+  "56": {
+    "start": {
+      "surah": 3,
+      "ayah": 113
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 119
+    }
+  },
+  "57": {
+    "start": {
+      "surah": 3,
+      "ayah": 120
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 127
+    }
+  },
+  "58": {
+    "start": {
+      "surah": 3,
+      "ayah": 128
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 134
+    }
+  },
+  "59": {
+    "start": {
+      "surah": 3,
+      "ayah": 135
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 141
+    }
+  },
+  "60": {
+    "start": {
+      "surah": 3,
+      "ayah": 142
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 149
+    }
+  },
+  "61": {
+    "start": {
+      "surah": 3,
+      "ayah": 150
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 156
+    }
+  },
+  "62": {
+    "start": {
+      "surah": 3,
+      "ayah": 157
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 163
+    }
+  },
+  "63": {
+    "start": {
+      "surah": 3,
+      "ayah": 164
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 171
+    }
+  },
+  "64": {
+    "start": {
+      "surah": 3,
+      "ayah": 172
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 178
+    }
+  },
+  "65": {
+    "start": {
+      "surah": 3,
+      "ayah": 179
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 185
+    }
+  },
+  "66": {
+    "start": {
+      "surah": 3,
+      "ayah": 186
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 193
+    }
+  },
+  "67": {
+    "start": {
+      "surah": 3,
+      "ayah": 194
+    },
+    "end": {
+      "surah": 3,
+      "ayah": 200
+    }
+  },
+  "68": {
+    "start": {
+      "surah": 4,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 8
+    }
+  },
+  "69": {
+    "start": {
+      "surah": 4,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 15
+    }
+  },
+  "70": {
+    "start": {
+      "surah": 4,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 22
+    }
+  },
+  "71": {
+    "start": {
+      "surah": 4,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 30
+    }
+  },
+  "72": {
+    "start": {
+      "surah": 4,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 37
+    }
+  },
+  "73": {
+    "start": {
+      "surah": 4,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 44
+    }
+  },
+  "74": {
+    "start": {
+      "surah": 4,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 52
+    }
+  },
+  "75": {
+    "start": {
+      "surah": 4,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 59
+    }
+  },
+  "76": {
+    "start": {
+      "surah": 4,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 66
+    }
+  },
+  "77": {
+    "start": {
+      "surah": 4,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 74
+    }
+  },
+  "78": {
+    "start": {
+      "surah": 4,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 81
+    }
+  },
+  "79": {
+    "start": {
+      "surah": 4,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 88
+    }
+  },
+  "80": {
+    "start": {
+      "surah": 4,
+      "ayah": 89
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 96
+    }
+  },
+  "81": {
+    "start": {
+      "surah": 4,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 103
+    }
+  },
+  "82": {
+    "start": {
+      "surah": 4,
+      "ayah": 104
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 111
+    }
+  },
+  "83": {
+    "start": {
+      "surah": 4,
+      "ayah": 112
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 118
+    }
+  },
+  "84": {
+    "start": {
+      "surah": 4,
+      "ayah": 119
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 125
+    }
+  },
+  "85": {
+    "start": {
+      "surah": 4,
+      "ayah": 126
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 133
+    }
+  },
+  "86": {
+    "start": {
+      "surah": 4,
+      "ayah": 134
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 140
+    }
+  },
+  "87": {
+    "start": {
+      "surah": 4,
+      "ayah": 141
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 147
+    }
+  },
+  "88": {
+    "start": {
+      "surah": 4,
+      "ayah": 148
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 155
+    }
+  },
+  "89": {
+    "start": {
+      "surah": 4,
+      "ayah": 156
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 162
+    }
+  },
+  "90": {
+    "start": {
+      "surah": 4,
+      "ayah": 163
+    },
+    "end": {
+      "surah": 4,
+      "ayah": 169
+    }
+  },
+  "91": {
+    "start": {
+      "surah": 4,
+      "ayah": 170
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 1
+    }
+  },
+  "92": {
+    "start": {
+      "surah": 5,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 8
+    }
+  },
+  "93": {
+    "start": {
+      "surah": 5,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 15
+    }
+  },
+  "94": {
+    "start": {
+      "surah": 5,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 23
+    }
+  },
+  "95": {
+    "start": {
+      "surah": 5,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 30
+    }
+  },
+  "96": {
+    "start": {
+      "surah": 5,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 37
+    }
+  },
+  "97": {
+    "start": {
+      "surah": 5,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 45
+    }
+  },
+  "98": {
+    "start": {
+      "surah": 5,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 52
+    }
+  },
+  "99": {
+    "start": {
+      "surah": 5,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 60
+    }
+  },
+  "100": {
+    "start": {
+      "surah": 5,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 67
+    }
+  },
+  "101": {
+    "start": {
+      "surah": 5,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 74
+    }
+  },
+  "102": {
+    "start": {
+      "surah": 5,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 82
+    }
+  },
+  "103": {
+    "start": {
+      "surah": 5,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 89
+    }
+  },
+  "104": {
+    "start": {
+      "surah": 5,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 96
+    }
+  },
+  "105": {
+    "start": {
+      "surah": 5,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 104
+    }
+  },
+  "106": {
+    "start": {
+      "surah": 5,
+      "ayah": 105
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 111
+    }
+  },
+  "107": {
+    "start": {
+      "surah": 5,
+      "ayah": 112
+    },
+    "end": {
+      "surah": 5,
+      "ayah": 118
+    }
+  },
+  "108": {
+    "start": {
+      "surah": 5,
+      "ayah": 119
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 6
+    }
+  },
+  "109": {
+    "start": {
+      "surah": 6,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 13
+    }
+  },
+  "110": {
+    "start": {
+      "surah": 6,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 20
+    }
+  },
+  "111": {
+    "start": {
+      "surah": 6,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 28
+    }
+  },
+  "112": {
+    "start": {
+      "surah": 6,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 35
+    }
+  },
+  "113": {
+    "start": {
+      "surah": 6,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 42
+    }
+  },
+  "114": {
+    "start": {
+      "surah": 6,
+      "ayah": 43
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 50
+    }
+  },
+  "115": {
+    "start": {
+      "surah": 6,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 57
+    }
+  },
+  "116": {
+    "start": {
+      "surah": 6,
+      "ayah": 58
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 65
+    }
+  },
+  "117": {
+    "start": {
+      "surah": 6,
+      "ayah": 66
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 72
+    }
+  },
+  "118": {
+    "start": {
+      "surah": 6,
+      "ayah": 73
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 79
+    }
+  },
+  "119": {
+    "start": {
+      "surah": 6,
+      "ayah": 80
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 87
+    }
+  },
+  "120": {
+    "start": {
+      "surah": 6,
+      "ayah": 88
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 94
+    }
+  },
+  "121": {
+    "start": {
+      "surah": 6,
+      "ayah": 95
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 101
+    }
+  },
+  "122": {
+    "start": {
+      "surah": 6,
+      "ayah": 102
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 109
+    }
+  },
+  "123": {
+    "start": {
+      "surah": 6,
+      "ayah": 110
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 116
+    }
+  },
+  "124": {
+    "start": {
+      "surah": 6,
+      "ayah": 117
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 123
+    }
+  },
+  "125": {
+    "start": {
+      "surah": 6,
+      "ayah": 124
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 131
+    }
+  },
+  "126": {
+    "start": {
+      "surah": 6,
+      "ayah": 132
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 138
+    }
+  },
+  "127": {
+    "start": {
+      "surah": 6,
+      "ayah": 139
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 145
+    }
+  },
+  "128": {
+    "start": {
+      "surah": 6,
+      "ayah": 146
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 153
+    }
+  },
+  "129": {
+    "start": {
+      "surah": 6,
+      "ayah": 154
+    },
+    "end": {
+      "surah": 6,
+      "ayah": 160
+    }
+  },
+  "130": {
+    "start": {
+      "surah": 6,
+      "ayah": 161
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 2
+    }
+  },
+  "131": {
+    "start": {
+      "surah": 7,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 10
+    }
+  },
+  "132": {
+    "start": {
+      "surah": 7,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 17
+    }
+  },
+  "133": {
+    "start": {
+      "surah": 7,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 25
+    }
+  },
+  "134": {
+    "start": {
+      "surah": 7,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 32
+    }
+  },
+  "135": {
+    "start": {
+      "surah": 7,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 39
+    }
+  },
+  "136": {
+    "start": {
+      "surah": 7,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 47
+    }
+  },
+  "137": {
+    "start": {
+      "surah": 7,
+      "ayah": 48
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 54
+    }
+  },
+  "138": {
+    "start": {
+      "surah": 7,
+      "ayah": 55
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 61
+    }
+  },
+  "139": {
+    "start": {
+      "surah": 7,
+      "ayah": 62
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 69
+    }
+  },
+  "140": {
+    "start": {
+      "surah": 7,
+      "ayah": 70
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 76
+    }
+  },
+  "141": {
+    "start": {
+      "surah": 7,
+      "ayah": 77
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 83
+    }
+  },
+  "142": {
+    "start": {
+      "surah": 7,
+      "ayah": 84
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 91
+    }
+  },
+  "143": {
+    "start": {
+      "surah": 7,
+      "ayah": 92
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 98
+    }
+  },
+  "144": {
+    "start": {
+      "surah": 7,
+      "ayah": 99
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 105
+    }
+  },
+  "145": {
+    "start": {
+      "surah": 7,
+      "ayah": 106
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 113
+    }
+  },
+  "146": {
+    "start": {
+      "surah": 7,
+      "ayah": 114
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 120
+    }
+  },
+  "147": {
+    "start": {
+      "surah": 7,
+      "ayah": 121
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 128
+    }
+  },
+  "148": {
+    "start": {
+      "surah": 7,
+      "ayah": 129
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 135
+    }
+  },
+  "149": {
+    "start": {
+      "surah": 7,
+      "ayah": 136
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 142
+    }
+  },
+  "150": {
+    "start": {
+      "surah": 7,
+      "ayah": 143
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 150
+    }
+  },
+  "151": {
+    "start": {
+      "surah": 7,
+      "ayah": 151
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 157
+    }
+  },
+  "152": {
+    "start": {
+      "surah": 7,
+      "ayah": 158
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 164
+    }
+  },
+  "153": {
+    "start": {
+      "surah": 7,
+      "ayah": 165
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 172
+    }
+  },
+  "154": {
+    "start": {
+      "surah": 7,
+      "ayah": 173
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 179
+    }
+  },
+  "155": {
+    "start": {
+      "surah": 7,
+      "ayah": 180
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 186
+    }
+  },
+  "156": {
+    "start": {
+      "surah": 7,
+      "ayah": 187
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 194
+    }
+  },
+  "157": {
+    "start": {
+      "surah": 7,
+      "ayah": 195
+    },
+    "end": {
+      "surah": 7,
+      "ayah": 201
+    }
+  },
+  "158": {
+    "start": {
+      "surah": 7,
+      "ayah": 202
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 2
+    }
+  },
+  "159": {
+    "start": {
+      "surah": 8,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 10
+    }
+  },
+  "160": {
+    "start": {
+      "surah": 8,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 17
+    }
+  },
+  "161": {
+    "start": {
+      "surah": 8,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 24
+    }
+  },
+  "162": {
+    "start": {
+      "surah": 8,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 32
+    }
+  },
+  "163": {
+    "start": {
+      "surah": 8,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 39
+    }
+  },
+  "164": {
+    "start": {
+      "surah": 8,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 47
+    }
+  },
+  "165": {
+    "start": {
+      "surah": 8,
+      "ayah": 48
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 54
+    }
+  },
+  "166": {
+    "start": {
+      "surah": 8,
+      "ayah": 55
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 61
+    }
+  },
+  "167": {
+    "start": {
+      "surah": 8,
+      "ayah": 62
+    },
+    "end": {
+      "surah": 8,
+      "ayah": 69
+    }
+  },
+  "168": {
+    "start": {
+      "surah": 8,
+      "ayah": 70
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 1
+    }
+  },
+  "169": {
+    "start": {
+      "surah": 9,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 8
+    }
+  },
+  "170": {
+    "start": {
+      "surah": 9,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 16
+    }
+  },
+  "171": {
+    "start": {
+      "surah": 9,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 23
+    }
+  },
+  "172": {
+    "start": {
+      "surah": 9,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 30
+    }
+  },
+  "173": {
+    "start": {
+      "surah": 9,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 38
+    }
+  },
+  "174": {
+    "start": {
+      "surah": 9,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 45
+    }
+  },
+  "175": {
+    "start": {
+      "surah": 9,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 52
+    }
+  },
+  "176": {
+    "start": {
+      "surah": 9,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 60
+    }
+  },
+  "177": {
+    "start": {
+      "surah": 9,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 67
+    }
+  },
+  "178": {
+    "start": {
+      "surah": 9,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 74
+    }
+  },
+  "179": {
+    "start": {
+      "surah": 9,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 82
+    }
+  },
+  "180": {
+    "start": {
+      "surah": 9,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 89
+    }
+  },
+  "181": {
+    "start": {
+      "surah": 9,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 97
+    }
+  },
+  "182": {
+    "start": {
+      "surah": 9,
+      "ayah": 98
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 104
+    }
+  },
+  "183": {
+    "start": {
+      "surah": 9,
+      "ayah": 105
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 111
+    }
+  },
+  "184": {
+    "start": {
+      "surah": 9,
+      "ayah": 112
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 119
+    }
+  },
+  "185": {
+    "start": {
+      "surah": 9,
+      "ayah": 120
+    },
+    "end": {
+      "surah": 9,
+      "ayah": 126
+    }
+  },
+  "186": {
+    "start": {
+      "surah": 9,
+      "ayah": 127
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 4
+    }
+  },
+  "187": {
+    "start": {
+      "surah": 10,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 12
+    }
+  },
+  "188": {
+    "start": {
+      "surah": 10,
+      "ayah": 13
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 19
+    }
+  },
+  "189": {
+    "start": {
+      "surah": 10,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 26
+    }
+  },
+  "190": {
+    "start": {
+      "surah": 10,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 34
+    }
+  },
+  "191": {
+    "start": {
+      "surah": 10,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 41
+    }
+  },
+  "192": {
+    "start": {
+      "surah": 10,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 48
+    }
+  },
+  "193": {
+    "start": {
+      "surah": 10,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 56
+    }
+  },
+  "194": {
+    "start": {
+      "surah": 10,
+      "ayah": 57
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 63
+    }
+  },
+  "195": {
+    "start": {
+      "surah": 10,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 70
+    }
+  },
+  "196": {
+    "start": {
+      "surah": 10,
+      "ayah": 71
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 78
+    }
+  },
+  "197": {
+    "start": {
+      "surah": 10,
+      "ayah": 79
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 85
+    }
+  },
+  "198": {
+    "start": {
+      "surah": 10,
+      "ayah": 86
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 93
+    }
+  },
+  "199": {
+    "start": {
+      "surah": 10,
+      "ayah": 94
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 100
+    }
+  },
+  "200": {
+    "start": {
+      "surah": 10,
+      "ayah": 101
+    },
+    "end": {
+      "surah": 10,
+      "ayah": 107
+    }
+  },
+  "201": {
+    "start": {
+      "surah": 10,
+      "ayah": 108
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 6
+    }
+  },
+  "202": {
+    "start": {
+      "surah": 11,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 13
+    }
+  },
+  "203": {
+    "start": {
+      "surah": 11,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 20
+    }
+  },
+  "204": {
+    "start": {
+      "surah": 11,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 28
+    }
+  },
+  "205": {
+    "start": {
+      "surah": 11,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 35
+    }
+  },
+  "206": {
+    "start": {
+      "surah": 11,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 42
+    }
+  },
+  "207": {
+    "start": {
+      "surah": 11,
+      "ayah": 43
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 50
+    }
+  },
+  "208": {
+    "start": {
+      "surah": 11,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 57
+    }
+  },
+  "209": {
+    "start": {
+      "surah": 11,
+      "ayah": 58
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 64
+    }
+  },
+  "210": {
+    "start": {
+      "surah": 11,
+      "ayah": 65
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 72
+    }
+  },
+  "211": {
+    "start": {
+      "surah": 11,
+      "ayah": 73
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 79
+    }
+  },
+  "212": {
+    "start": {
+      "surah": 11,
+      "ayah": 80
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 86
+    }
+  },
+  "213": {
+    "start": {
+      "surah": 11,
+      "ayah": 87
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 94
+    }
+  },
+  "214": {
+    "start": {
+      "surah": 11,
+      "ayah": 95
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 101
+    }
+  },
+  "215": {
+    "start": {
+      "surah": 11,
+      "ayah": 102
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 109
+    }
+  },
+  "216": {
+    "start": {
+      "surah": 11,
+      "ayah": 110
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 116
+    }
+  },
+  "217": {
+    "start": {
+      "surah": 11,
+      "ayah": 117
+    },
+    "end": {
+      "surah": 11,
+      "ayah": 123
+    }
+  },
+  "218": {
+    "start": {
+      "surah": 12,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 8
+    }
+  },
+  "219": {
+    "start": {
+      "surah": 12,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 15
+    }
+  },
+  "220": {
+    "start": {
+      "surah": 12,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 22
+    }
+  },
+  "221": {
+    "start": {
+      "surah": 12,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 30
+    }
+  },
+  "222": {
+    "start": {
+      "surah": 12,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 37
+    }
+  },
+  "223": {
+    "start": {
+      "surah": 12,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 44
+    }
+  },
+  "224": {
+    "start": {
+      "surah": 12,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 52
+    }
+  },
+  "225": {
+    "start": {
+      "surah": 12,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 59
+    }
+  },
+  "226": {
+    "start": {
+      "surah": 12,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 66
+    }
+  },
+  "227": {
+    "start": {
+      "surah": 12,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 74
+    }
+  },
+  "228": {
+    "start": {
+      "surah": 12,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 81
+    }
+  },
+  "229": {
+    "start": {
+      "surah": 12,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 89
+    }
+  },
+  "230": {
+    "start": {
+      "surah": 12,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 96
+    }
+  },
+  "231": {
+    "start": {
+      "surah": 12,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 103
+    }
+  },
+  "232": {
+    "start": {
+      "surah": 12,
+      "ayah": 104
+    },
+    "end": {
+      "surah": 12,
+      "ayah": 111
+    }
+  },
+  "233": {
+    "start": {
+      "surah": 13,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 13,
+      "ayah": 7
+    }
+  },
+  "234": {
+    "start": {
+      "surah": 13,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 13,
+      "ayah": 14
+    }
+  },
+  "235": {
+    "start": {
+      "surah": 13,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 13,
+      "ayah": 22
+    }
+  },
+  "236": {
+    "start": {
+      "surah": 13,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 13,
+      "ayah": 29
+    }
+  },
+  "237": {
+    "start": {
+      "surah": 13,
+      "ayah": 30
+    },
+    "end": {
+      "surah": 13,
+      "ayah": 36
+    }
+  },
+  "238": {
+    "start": {
+      "surah": 13,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 1
+    }
+  },
+  "239": {
+    "start": {
+      "surah": 14,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 8
+    }
+  },
+  "240": {
+    "start": {
+      "surah": 14,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 15
+    }
+  },
+  "241": {
+    "start": {
+      "surah": 14,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 23
+    }
+  },
+  "242": {
+    "start": {
+      "surah": 14,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 30
+    }
+  },
+  "243": {
+    "start": {
+      "surah": 14,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 37
+    }
+  },
+  "244": {
+    "start": {
+      "surah": 14,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 45
+    }
+  },
+  "245": {
+    "start": {
+      "surah": 14,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 14,
+      "ayah": 52
+    }
+  },
+  "246": {
+    "start": {
+      "surah": 15,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 8
+    }
+  },
+  "247": {
+    "start": {
+      "surah": 15,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 15
+    }
+  },
+  "248": {
+    "start": {
+      "surah": 15,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 22
+    }
+  },
+  "249": {
+    "start": {
+      "surah": 15,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 30
+    }
+  },
+  "250": {
+    "start": {
+      "surah": 15,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 37
+    }
+  },
+  "251": {
+    "start": {
+      "surah": 15,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 44
+    }
+  },
+  "252": {
+    "start": {
+      "surah": 15,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 52
+    }
+  },
+  "253": {
+    "start": {
+      "surah": 15,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 59
+    }
+  },
+  "254": {
+    "start": {
+      "surah": 15,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 66
+    }
+  },
+  "255": {
+    "start": {
+      "surah": 15,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 74
+    }
+  },
+  "256": {
+    "start": {
+      "surah": 15,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 81
+    }
+  },
+  "257": {
+    "start": {
+      "surah": 15,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 88
+    }
+  },
+  "258": {
+    "start": {
+      "surah": 15,
+      "ayah": 89
+    },
+    "end": {
+      "surah": 15,
+      "ayah": 96
+    }
+  },
+  "259": {
+    "start": {
+      "surah": 15,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 4
+    }
+  },
+  "260": {
+    "start": {
+      "surah": 16,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 11
+    }
+  },
+  "261": {
+    "start": {
+      "surah": 16,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 19
+    }
+  },
+  "262": {
+    "start": {
+      "surah": 16,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 26
+    }
+  },
+  "263": {
+    "start": {
+      "surah": 16,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 34
+    }
+  },
+  "264": {
+    "start": {
+      "surah": 16,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 41
+    }
+  },
+  "265": {
+    "start": {
+      "surah": 16,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 48
+    }
+  },
+  "266": {
+    "start": {
+      "surah": 16,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 56
+    }
+  },
+  "267": {
+    "start": {
+      "surah": 16,
+      "ayah": 57
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 63
+    }
+  },
+  "268": {
+    "start": {
+      "surah": 16,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 70
+    }
+  },
+  "269": {
+    "start": {
+      "surah": 16,
+      "ayah": 71
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 78
+    }
+  },
+  "270": {
+    "start": {
+      "surah": 16,
+      "ayah": 79
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 85
+    }
+  },
+  "271": {
+    "start": {
+      "surah": 16,
+      "ayah": 86
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 92
+    }
+  },
+  "272": {
+    "start": {
+      "surah": 16,
+      "ayah": 93
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 100
+    }
+  },
+  "273": {
+    "start": {
+      "surah": 16,
+      "ayah": 101
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 107
+    }
+  },
+  "274": {
+    "start": {
+      "surah": 16,
+      "ayah": 108
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 114
+    }
+  },
+  "275": {
+    "start": {
+      "surah": 16,
+      "ayah": 115
+    },
+    "end": {
+      "surah": 16,
+      "ayah": 122
+    }
+  },
+  "276": {
+    "start": {
+      "surah": 16,
+      "ayah": 123
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 1
+    }
+  },
+  "277": {
+    "start": {
+      "surah": 17,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 8
+    }
+  },
+  "278": {
+    "start": {
+      "surah": 17,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 16
+    }
+  },
+  "279": {
+    "start": {
+      "surah": 17,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 23
+    }
+  },
+  "280": {
+    "start": {
+      "surah": 17,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 31
+    }
+  },
+  "281": {
+    "start": {
+      "surah": 17,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 38
+    }
+  },
+  "282": {
+    "start": {
+      "surah": 17,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 45
+    }
+  },
+  "283": {
+    "start": {
+      "surah": 17,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 53
+    }
+  },
+  "284": {
+    "start": {
+      "surah": 17,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 60
+    }
+  },
+  "285": {
+    "start": {
+      "surah": 17,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 67
+    }
+  },
+  "286": {
+    "start": {
+      "surah": 17,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 75
+    }
+  },
+  "287": {
+    "start": {
+      "surah": 17,
+      "ayah": 76
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 82
+    }
+  },
+  "288": {
+    "start": {
+      "surah": 17,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 89
+    }
+  },
+  "289": {
+    "start": {
+      "surah": 17,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 97
+    }
+  },
+  "290": {
+    "start": {
+      "surah": 17,
+      "ayah": 98
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 104
+    }
+  },
+  "291": {
+    "start": {
+      "surah": 17,
+      "ayah": 105
+    },
+    "end": {
+      "surah": 17,
+      "ayah": 111
+    }
+  },
+  "292": {
+    "start": {
+      "surah": 18,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 8
+    }
+  },
+  "293": {
+    "start": {
+      "surah": 18,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 15
+    }
+  },
+  "294": {
+    "start": {
+      "surah": 18,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 23
+    }
+  },
+  "295": {
+    "start": {
+      "surah": 18,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 30
+    }
+  },
+  "296": {
+    "start": {
+      "surah": 18,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 37
+    }
+  },
+  "297": {
+    "start": {
+      "surah": 18,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 45
+    }
+  },
+  "298": {
+    "start": {
+      "surah": 18,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 52
+    }
+  },
+  "299": {
+    "start": {
+      "surah": 18,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 59
+    }
+  },
+  "300": {
+    "start": {
+      "surah": 18,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 67
+    }
+  },
+  "301": {
+    "start": {
+      "surah": 18,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 74
+    }
+  },
+  "302": {
+    "start": {
+      "surah": 18,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 81
+    }
+  },
+  "303": {
+    "start": {
+      "surah": 18,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 89
+    }
+  },
+  "304": {
+    "start": {
+      "surah": 18,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 96
+    }
+  },
+  "305": {
+    "start": {
+      "surah": 18,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 18,
+      "ayah": 103
+    }
+  },
+  "306": {
+    "start": {
+      "surah": 18,
+      "ayah": 104
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 1
+    }
+  },
+  "307": {
+    "start": {
+      "surah": 19,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 8
+    }
+  },
+  "308": {
+    "start": {
+      "surah": 19,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 15
+    }
+  },
+  "309": {
+    "start": {
+      "surah": 19,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 23
+    }
+  },
+  "310": {
+    "start": {
+      "surah": 19,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 30
+    }
+  },
+  "311": {
+    "start": {
+      "surah": 19,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 38
+    }
+  },
+  "312": {
+    "start": {
+      "surah": 19,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 45
+    }
+  },
+  "313": {
+    "start": {
+      "surah": 19,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 52
+    }
+  },
+  "314": {
+    "start": {
+      "surah": 19,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 60
+    }
+  },
+  "315": {
+    "start": {
+      "surah": 19,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 67
+    }
+  },
+  "316": {
+    "start": {
+      "surah": 19,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 74
+    }
+  },
+  "317": {
+    "start": {
+      "surah": 19,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 82
+    }
+  },
+  "318": {
+    "start": {
+      "surah": 19,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 89
+    }
+  },
+  "319": {
+    "start": {
+      "surah": 19,
+      "ayah": 90
+    },
+    "end": {
+      "surah": 19,
+      "ayah": 96
+    }
+  },
+  "320": {
+    "start": {
+      "surah": 19,
+      "ayah": 97
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 6
+    }
+  },
+  "321": {
+    "start": {
+      "surah": 20,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 13
+    }
+  },
+  "322": {
+    "start": {
+      "surah": 20,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 20
+    }
+  },
+  "323": {
+    "start": {
+      "surah": 20,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 28
+    }
+  },
+  "324": {
+    "start": {
+      "surah": 20,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 35
+    }
+  },
+  "325": {
+    "start": {
+      "surah": 20,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 42
+    }
+  },
+  "326": {
+    "start": {
+      "surah": 20,
+      "ayah": 43
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 50
+    }
+  },
+  "327": {
+    "start": {
+      "surah": 20,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 57
+    }
+  },
+  "328": {
+    "start": {
+      "surah": 20,
+      "ayah": 58
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 65
+    }
+  },
+  "329": {
+    "start": {
+      "surah": 20,
+      "ayah": 66
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 72
+    }
+  },
+  "330": {
+    "start": {
+      "surah": 20,
+      "ayah": 73
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 79
+    }
+  },
+  "331": {
+    "start": {
+      "surah": 20,
+      "ayah": 80
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 87
+    }
+  },
+  "332": {
+    "start": {
+      "surah": 20,
+      "ayah": 88
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 94
+    }
+  },
+  "333": {
+    "start": {
+      "surah": 20,
+      "ayah": 95
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 101
+    }
+  },
+  "334": {
+    "start": {
+      "surah": 20,
+      "ayah": 102
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 109
+    }
+  },
+  "335": {
+    "start": {
+      "surah": 20,
+      "ayah": 110
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 116
+    }
+  },
+  "336": {
+    "start": {
+      "surah": 20,
+      "ayah": 117
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 123
+    }
+  },
+  "337": {
+    "start": {
+      "surah": 20,
+      "ayah": 124
+    },
+    "end": {
+      "surah": 20,
+      "ayah": 131
+    }
+  },
+  "338": {
+    "start": {
+      "surah": 20,
+      "ayah": 132
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 3
+    }
+  },
+  "339": {
+    "start": {
+      "surah": 21,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 10
+    }
+  },
+  "340": {
+    "start": {
+      "surah": 21,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 18
+    }
+  },
+  "341": {
+    "start": {
+      "surah": 21,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 25
+    }
+  },
+  "342": {
+    "start": {
+      "surah": 21,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 32
+    }
+  },
+  "343": {
+    "start": {
+      "surah": 21,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 40
+    }
+  },
+  "344": {
+    "start": {
+      "surah": 21,
+      "ayah": 41
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 47
+    }
+  },
+  "345": {
+    "start": {
+      "surah": 21,
+      "ayah": 48
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 55
+    }
+  },
+  "346": {
+    "start": {
+      "surah": 21,
+      "ayah": 56
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 62
+    }
+  },
+  "347": {
+    "start": {
+      "surah": 21,
+      "ayah": 63
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 69
+    }
+  },
+  "348": {
+    "start": {
+      "surah": 21,
+      "ayah": 70
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 77
+    }
+  },
+  "349": {
+    "start": {
+      "surah": 21,
+      "ayah": 78
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 84
+    }
+  },
+  "350": {
+    "start": {
+      "surah": 21,
+      "ayah": 85
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 91
+    }
+  },
+  "351": {
+    "start": {
+      "surah": 21,
+      "ayah": 92
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 99
+    }
+  },
+  "352": {
+    "start": {
+      "surah": 21,
+      "ayah": 100
+    },
+    "end": {
+      "surah": 21,
+      "ayah": 106
+    }
+  },
+  "353": {
+    "start": {
+      "surah": 21,
+      "ayah": 107
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 1
+    }
+  },
+  "354": {
+    "start": {
+      "surah": 22,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 9
+    }
+  },
+  "355": {
+    "start": {
+      "surah": 22,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 16
+    }
+  },
+  "356": {
+    "start": {
+      "surah": 22,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 23
+    }
+  },
+  "357": {
+    "start": {
+      "surah": 22,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 31
+    }
+  },
+  "358": {
+    "start": {
+      "surah": 22,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 38
+    }
+  },
+  "359": {
+    "start": {
+      "surah": 22,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 46
+    }
+  },
+  "360": {
+    "start": {
+      "surah": 22,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 53
+    }
+  },
+  "361": {
+    "start": {
+      "surah": 22,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 60
+    }
+  },
+  "362": {
+    "start": {
+      "surah": 22,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 68
+    }
+  },
+  "363": {
+    "start": {
+      "surah": 22,
+      "ayah": 69
+    },
+    "end": {
+      "surah": 22,
+      "ayah": 75
+    }
+  },
+  "364": {
+    "start": {
+      "surah": 22,
+      "ayah": 76
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 4
+    }
+  },
+  "365": {
+    "start": {
+      "surah": 23,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 12
+    }
+  },
+  "366": {
+    "start": {
+      "surah": 23,
+      "ayah": 13
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 19
+    }
+  },
+  "367": {
+    "start": {
+      "surah": 23,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 26
+    }
+  },
+  "368": {
+    "start": {
+      "surah": 23,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 34
+    }
+  },
+  "369": {
+    "start": {
+      "surah": 23,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 41
+    }
+  },
+  "370": {
+    "start": {
+      "surah": 23,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 48
+    }
+  },
+  "371": {
+    "start": {
+      "surah": 23,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 56
+    }
+  },
+  "372": {
+    "start": {
+      "surah": 23,
+      "ayah": 57
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 63
+    }
+  },
+  "373": {
+    "start": {
+      "surah": 23,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 70
+    }
+  },
+  "374": {
+    "start": {
+      "surah": 23,
+      "ayah": 71
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 78
+    }
+  },
+  "375": {
+    "start": {
+      "surah": 23,
+      "ayah": 79
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 85
+    }
+  },
+  "376": {
+    "start": {
+      "surah": 23,
+      "ayah": 86
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 93
+    }
+  },
+  "377": {
+    "start": {
+      "surah": 23,
+      "ayah": 94
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 100
+    }
+  },
+  "378": {
+    "start": {
+      "surah": 23,
+      "ayah": 101
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 107
+    }
+  },
+  "379": {
+    "start": {
+      "surah": 23,
+      "ayah": 108
+    },
+    "end": {
+      "surah": 23,
+      "ayah": 115
+    }
+  },
+  "380": {
+    "start": {
+      "surah": 23,
+      "ayah": 116
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 4
+    }
+  },
+  "381": {
+    "start": {
+      "surah": 24,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 11
+    }
+  },
+  "382": {
+    "start": {
+      "surah": 24,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 19
+    }
+  },
+  "383": {
+    "start": {
+      "surah": 24,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 26
+    }
+  },
+  "384": {
+    "start": {
+      "surah": 24,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 33
+    }
+  },
+  "385": {
+    "start": {
+      "surah": 24,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 41
+    }
+  },
+  "386": {
+    "start": {
+      "surah": 24,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 48
+    }
+  },
+  "387": {
+    "start": {
+      "surah": 24,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 55
+    }
+  },
+  "388": {
+    "start": {
+      "surah": 24,
+      "ayah": 56
+    },
+    "end": {
+      "surah": 24,
+      "ayah": 63
+    }
+  },
+  "389": {
+    "start": {
+      "surah": 24,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 6
+    }
+  },
+  "390": {
+    "start": {
+      "surah": 25,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 13
+    }
+  },
+  "391": {
+    "start": {
+      "surah": 25,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 21
+    }
+  },
+  "392": {
+    "start": {
+      "surah": 25,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 28
+    }
+  },
+  "393": {
+    "start": {
+      "surah": 25,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 36
+    }
+  },
+  "394": {
+    "start": {
+      "surah": 25,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 43
+    }
+  },
+  "395": {
+    "start": {
+      "surah": 25,
+      "ayah": 44
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 50
+    }
+  },
+  "396": {
+    "start": {
+      "surah": 25,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 58
+    }
+  },
+  "397": {
+    "start": {
+      "surah": 25,
+      "ayah": 59
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 65
+    }
+  },
+  "398": {
+    "start": {
+      "surah": 25,
+      "ayah": 66
+    },
+    "end": {
+      "surah": 25,
+      "ayah": 72
+    }
+  },
+  "399": {
+    "start": {
+      "surah": 25,
+      "ayah": 73
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 3
+    }
+  },
+  "400": {
+    "start": {
+      "surah": 26,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 10
+    }
+  },
+  "401": {
+    "start": {
+      "surah": 26,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 17
+    }
+  },
+  "402": {
+    "start": {
+      "surah": 26,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 25
+    }
+  },
+  "403": {
+    "start": {
+      "surah": 26,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 32
+    }
+  },
+  "404": {
+    "start": {
+      "surah": 26,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 39
+    }
+  },
+  "405": {
+    "start": {
+      "surah": 26,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 47
+    }
+  },
+  "406": {
+    "start": {
+      "surah": 26,
+      "ayah": 48
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 54
+    }
+  },
+  "407": {
+    "start": {
+      "surah": 26,
+      "ayah": 55
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 61
+    }
+  },
+  "408": {
+    "start": {
+      "surah": 26,
+      "ayah": 62
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 69
+    }
+  },
+  "409": {
+    "start": {
+      "surah": 26,
+      "ayah": 70
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 76
+    }
+  },
+  "410": {
+    "start": {
+      "surah": 26,
+      "ayah": 77
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 84
+    }
+  },
+  "411": {
+    "start": {
+      "surah": 26,
+      "ayah": 85
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 91
+    }
+  },
+  "412": {
+    "start": {
+      "surah": 26,
+      "ayah": 92
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 98
+    }
+  },
+  "413": {
+    "start": {
+      "surah": 26,
+      "ayah": 99
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 106
+    }
+  },
+  "414": {
+    "start": {
+      "surah": 26,
+      "ayah": 107
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 113
+    }
+  },
+  "415": {
+    "start": {
+      "surah": 26,
+      "ayah": 114
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 120
+    }
+  },
+  "416": {
+    "start": {
+      "surah": 26,
+      "ayah": 121
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 128
+    }
+  },
+  "417": {
+    "start": {
+      "surah": 26,
+      "ayah": 129
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 135
+    }
+  },
+  "418": {
+    "start": {
+      "surah": 26,
+      "ayah": 136
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 142
+    }
+  },
+  "419": {
+    "start": {
+      "surah": 26,
+      "ayah": 143
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 150
+    }
+  },
+  "420": {
+    "start": {
+      "surah": 26,
+      "ayah": 151
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 157
+    }
+  },
+  "421": {
+    "start": {
+      "surah": 26,
+      "ayah": 158
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 164
+    }
+  },
+  "422": {
+    "start": {
+      "surah": 26,
+      "ayah": 165
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 172
+    }
+  },
+  "423": {
+    "start": {
+      "surah": 26,
+      "ayah": 173
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 179
+    }
+  },
+  "424": {
+    "start": {
+      "surah": 26,
+      "ayah": 180
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 186
+    }
+  },
+  "425": {
+    "start": {
+      "surah": 26,
+      "ayah": 187
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 194
+    }
+  },
+  "426": {
+    "start": {
+      "surah": 26,
+      "ayah": 195
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 201
+    }
+  },
+  "427": {
+    "start": {
+      "surah": 26,
+      "ayah": 202
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 209
+    }
+  },
+  "428": {
+    "start": {
+      "surah": 26,
+      "ayah": 210
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 216
+    }
+  },
+  "429": {
+    "start": {
+      "surah": 26,
+      "ayah": 217
+    },
+    "end": {
+      "surah": 26,
+      "ayah": 223
+    }
+  },
+  "430": {
+    "start": {
+      "surah": 26,
+      "ayah": 224
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 4
+    }
+  },
+  "431": {
+    "start": {
+      "surah": 27,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 11
+    }
+  },
+  "432": {
+    "start": {
+      "surah": 27,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 18
+    }
+  },
+  "433": {
+    "start": {
+      "surah": 27,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 26
+    }
+  },
+  "434": {
+    "start": {
+      "surah": 27,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 33
+    }
+  },
+  "435": {
+    "start": {
+      "surah": 27,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 40
+    }
+  },
+  "436": {
+    "start": {
+      "surah": 27,
+      "ayah": 41
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 48
+    }
+  },
+  "437": {
+    "start": {
+      "surah": 27,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 55
+    }
+  },
+  "438": {
+    "start": {
+      "surah": 27,
+      "ayah": 56
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 62
+    }
+  },
+  "439": {
+    "start": {
+      "surah": 27,
+      "ayah": 63
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 70
+    }
+  },
+  "440": {
+    "start": {
+      "surah": 27,
+      "ayah": 71
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 77
+    }
+  },
+  "441": {
+    "start": {
+      "surah": 27,
+      "ayah": 78
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 85
+    }
+  },
+  "442": {
+    "start": {
+      "surah": 27,
+      "ayah": 86
+    },
+    "end": {
+      "surah": 27,
+      "ayah": 92
+    }
+  },
+  "443": {
+    "start": {
+      "surah": 27,
+      "ayah": 93
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 6
+    }
+  },
+  "444": {
+    "start": {
+      "surah": 28,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 14
+    }
+  },
+  "445": {
+    "start": {
+      "surah": 28,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 21
+    }
+  },
+  "446": {
+    "start": {
+      "surah": 28,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 28
+    }
+  },
+  "447": {
+    "start": {
+      "surah": 28,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 36
+    }
+  },
+  "448": {
+    "start": {
+      "surah": 28,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 43
+    }
+  },
+  "449": {
+    "start": {
+      "surah": 28,
+      "ayah": 44
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 50
+    }
+  },
+  "450": {
+    "start": {
+      "surah": 28,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 58
+    }
+  },
+  "451": {
+    "start": {
+      "surah": 28,
+      "ayah": 59
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 65
+    }
+  },
+  "452": {
+    "start": {
+      "surah": 28,
+      "ayah": 66
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 72
+    }
+  },
+  "453": {
+    "start": {
+      "surah": 28,
+      "ayah": 73
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 80
+    }
+  },
+  "454": {
+    "start": {
+      "surah": 28,
+      "ayah": 81
+    },
+    "end": {
+      "surah": 28,
+      "ayah": 87
+    }
+  },
+  "455": {
+    "start": {
+      "surah": 28,
+      "ayah": 88
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 6
+    }
+  },
+  "456": {
+    "start": {
+      "surah": 29,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 14
+    }
+  },
+  "457": {
+    "start": {
+      "surah": 29,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 21
+    }
+  },
+  "458": {
+    "start": {
+      "surah": 29,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 29
+    }
+  },
+  "459": {
+    "start": {
+      "surah": 29,
+      "ayah": 30
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 36
+    }
+  },
+  "460": {
+    "start": {
+      "surah": 29,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 43
+    }
+  },
+  "461": {
+    "start": {
+      "surah": 29,
+      "ayah": 44
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 51
+    }
+  },
+  "462": {
+    "start": {
+      "surah": 29,
+      "ayah": 52
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 58
+    }
+  },
+  "463": {
+    "start": {
+      "surah": 29,
+      "ayah": 59
+    },
+    "end": {
+      "surah": 29,
+      "ayah": 65
+    }
+  },
+  "464": {
+    "start": {
+      "surah": 29,
+      "ayah": 66
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 4
+    }
+  },
+  "465": {
+    "start": {
+      "surah": 30,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 11
+    }
+  },
+  "466": {
+    "start": {
+      "surah": 30,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 18
+    }
+  },
+  "467": {
+    "start": {
+      "surah": 30,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 26
+    }
+  },
+  "468": {
+    "start": {
+      "surah": 30,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 33
+    }
+  },
+  "469": {
+    "start": {
+      "surah": 30,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 40
+    }
+  },
+  "470": {
+    "start": {
+      "surah": 30,
+      "ayah": 41
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 48
+    }
+  },
+  "471": {
+    "start": {
+      "surah": 30,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 30,
+      "ayah": 55
+    }
+  },
+  "472": {
+    "start": {
+      "surah": 30,
+      "ayah": 56
+    },
+    "end": {
+      "surah": 31,
+      "ayah": 2
+    }
+  },
+  "473": {
+    "start": {
+      "surah": 31,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 31,
+      "ayah": 10
+    }
+  },
+  "474": {
+    "start": {
+      "surah": 31,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 31,
+      "ayah": 17
+    }
+  },
+  "475": {
+    "start": {
+      "surah": 31,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 31,
+      "ayah": 25
+    }
+  },
+  "476": {
+    "start": {
+      "surah": 31,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 31,
+      "ayah": 32
+    }
+  },
+  "477": {
+    "start": {
+      "surah": 31,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 32,
+      "ayah": 5
+    }
+  },
+  "478": {
+    "start": {
+      "surah": 32,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 32,
+      "ayah": 13
+    }
+  },
+  "479": {
+    "start": {
+      "surah": 32,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 32,
+      "ayah": 20
+    }
+  },
+  "480": {
+    "start": {
+      "surah": 32,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 32,
+      "ayah": 27
+    }
+  },
+  "481": {
+    "start": {
+      "surah": 32,
+      "ayah": 28
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 5
+    }
+  },
+  "482": {
+    "start": {
+      "surah": 33,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 12
+    }
+  },
+  "483": {
+    "start": {
+      "surah": 33,
+      "ayah": 13
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 19
+    }
+  },
+  "484": {
+    "start": {
+      "surah": 33,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 27
+    }
+  },
+  "485": {
+    "start": {
+      "surah": 33,
+      "ayah": 28
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 34
+    }
+  },
+  "486": {
+    "start": {
+      "surah": 33,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 41
+    }
+  },
+  "487": {
+    "start": {
+      "surah": 33,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 49
+    }
+  },
+  "488": {
+    "start": {
+      "surah": 33,
+      "ayah": 50
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 56
+    }
+  },
+  "489": {
+    "start": {
+      "surah": 33,
+      "ayah": 57
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 63
+    }
+  },
+  "490": {
+    "start": {
+      "surah": 33,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 33,
+      "ayah": 71
+    }
+  },
+  "491": {
+    "start": {
+      "surah": 33,
+      "ayah": 72
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 5
+    }
+  },
+  "492": {
+    "start": {
+      "surah": 34,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 13
+    }
+  },
+  "493": {
+    "start": {
+      "surah": 34,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 20
+    }
+  },
+  "494": {
+    "start": {
+      "surah": 34,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 27
+    }
+  },
+  "495": {
+    "start": {
+      "surah": 34,
+      "ayah": 28
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 35
+    }
+  },
+  "496": {
+    "start": {
+      "surah": 34,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 42
+    }
+  },
+  "497": {
+    "start": {
+      "surah": 34,
+      "ayah": 43
+    },
+    "end": {
+      "surah": 34,
+      "ayah": 49
+    }
+  },
+  "498": {
+    "start": {
+      "surah": 34,
+      "ayah": 50
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 3
+    }
+  },
+  "499": {
+    "start": {
+      "surah": 35,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 10
+    }
+  },
+  "500": {
+    "start": {
+      "surah": 35,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 17
+    }
+  },
+  "501": {
+    "start": {
+      "surah": 35,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 25
+    }
+  },
+  "502": {
+    "start": {
+      "surah": 35,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 32
+    }
+  },
+  "503": {
+    "start": {
+      "surah": 35,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 35,
+      "ayah": 39
+    }
+  },
+  "504": {
+    "start": {
+      "surah": 35,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 2
+    }
+  },
+  "505": {
+    "start": {
+      "surah": 36,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 9
+    }
+  },
+  "506": {
+    "start": {
+      "surah": 36,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 17
+    }
+  },
+  "507": {
+    "start": {
+      "surah": 36,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 24
+    }
+  },
+  "508": {
+    "start": {
+      "surah": 36,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 31
+    }
+  },
+  "509": {
+    "start": {
+      "surah": 36,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 39
+    }
+  },
+  "510": {
+    "start": {
+      "surah": 36,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 46
+    }
+  },
+  "511": {
+    "start": {
+      "surah": 36,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 53
+    }
+  },
+  "512": {
+    "start": {
+      "surah": 36,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 61
+    }
+  },
+  "513": {
+    "start": {
+      "surah": 36,
+      "ayah": 62
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 68
+    }
+  },
+  "514": {
+    "start": {
+      "surah": 36,
+      "ayah": 69
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 75
+    }
+  },
+  "515": {
+    "start": {
+      "surah": 36,
+      "ayah": 76
+    },
+    "end": {
+      "surah": 36,
+      "ayah": 83
+    }
+  },
+  "516": {
+    "start": {
+      "surah": 37,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 7
+    }
+  },
+  "517": {
+    "start": {
+      "surah": 37,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 14
+    }
+  },
+  "518": {
+    "start": {
+      "surah": 37,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 22
+    }
+  },
+  "519": {
+    "start": {
+      "surah": 37,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 29
+    }
+  },
+  "520": {
+    "start": {
+      "surah": 37,
+      "ayah": 30
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 36
+    }
+  },
+  "521": {
+    "start": {
+      "surah": 37,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 44
+    }
+  },
+  "522": {
+    "start": {
+      "surah": 37,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 51
+    }
+  },
+  "523": {
+    "start": {
+      "surah": 37,
+      "ayah": 52
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 59
+    }
+  },
+  "524": {
+    "start": {
+      "surah": 37,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 66
+    }
+  },
+  "525": {
+    "start": {
+      "surah": 37,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 73
+    }
+  },
+  "526": {
+    "start": {
+      "surah": 37,
+      "ayah": 74
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 81
+    }
+  },
+  "527": {
+    "start": {
+      "surah": 37,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 88
+    }
+  },
+  "528": {
+    "start": {
+      "surah": 37,
+      "ayah": 89
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 95
+    }
+  },
+  "529": {
+    "start": {
+      "surah": 37,
+      "ayah": 96
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 103
+    }
+  },
+  "530": {
+    "start": {
+      "surah": 37,
+      "ayah": 104
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 110
+    }
+  },
+  "531": {
+    "start": {
+      "surah": 37,
+      "ayah": 111
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 117
+    }
+  },
+  "532": {
+    "start": {
+      "surah": 37,
+      "ayah": 118
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 125
+    }
+  },
+  "533": {
+    "start": {
+      "surah": 37,
+      "ayah": 126
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 132
+    }
+  },
+  "534": {
+    "start": {
+      "surah": 37,
+      "ayah": 133
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 139
+    }
+  },
+  "535": {
+    "start": {
+      "surah": 37,
+      "ayah": 140
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 147
+    }
+  },
+  "536": {
+    "start": {
+      "surah": 37,
+      "ayah": 148
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 154
+    }
+  },
+  "537": {
+    "start": {
+      "surah": 37,
+      "ayah": 155
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 161
+    }
+  },
+  "538": {
+    "start": {
+      "surah": 37,
+      "ayah": 162
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 169
+    }
+  },
+  "539": {
+    "start": {
+      "surah": 37,
+      "ayah": 170
+    },
+    "end": {
+      "surah": 37,
+      "ayah": 176
+    }
+  },
+  "540": {
+    "start": {
+      "surah": 37,
+      "ayah": 177
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 2
+    }
+  },
+  "541": {
+    "start": {
+      "surah": 38,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 9
+    }
+  },
+  "542": {
+    "start": {
+      "surah": 38,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 16
+    }
+  },
+  "543": {
+    "start": {
+      "surah": 38,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 24
+    }
+  },
+  "544": {
+    "start": {
+      "surah": 38,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 31
+    }
+  },
+  "545": {
+    "start": {
+      "surah": 38,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 38
+    }
+  },
+  "546": {
+    "start": {
+      "surah": 38,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 46
+    }
+  },
+  "547": {
+    "start": {
+      "surah": 38,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 53
+    }
+  },
+  "548": {
+    "start": {
+      "surah": 38,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 60
+    }
+  },
+  "549": {
+    "start": {
+      "surah": 38,
+      "ayah": 61
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 68
+    }
+  },
+  "550": {
+    "start": {
+      "surah": 38,
+      "ayah": 69
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 75
+    }
+  },
+  "551": {
+    "start": {
+      "surah": 38,
+      "ayah": 76
+    },
+    "end": {
+      "surah": 38,
+      "ayah": 82
+    }
+  },
+  "552": {
+    "start": {
+      "surah": 38,
+      "ayah": 83
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 2
+    }
+  },
+  "553": {
+    "start": {
+      "surah": 39,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 9
+    }
+  },
+  "554": {
+    "start": {
+      "surah": 39,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 16
+    }
+  },
+  "555": {
+    "start": {
+      "surah": 39,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 24
+    }
+  },
+  "556": {
+    "start": {
+      "surah": 39,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 31
+    }
+  },
+  "557": {
+    "start": {
+      "surah": 39,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 39
+    }
+  },
+  "558": {
+    "start": {
+      "surah": 39,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 46
+    }
+  },
+  "559": {
+    "start": {
+      "surah": 39,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 53
+    }
+  },
+  "560": {
+    "start": {
+      "surah": 39,
+      "ayah": 54
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 61
+    }
+  },
+  "561": {
+    "start": {
+      "surah": 39,
+      "ayah": 62
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 68
+    }
+  },
+  "562": {
+    "start": {
+      "surah": 39,
+      "ayah": 69
+    },
+    "end": {
+      "surah": 39,
+      "ayah": 75
+    }
+  },
+  "563": {
+    "start": {
+      "surah": 40,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 8
+    }
+  },
+  "564": {
+    "start": {
+      "surah": 40,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 15
+    }
+  },
+  "565": {
+    "start": {
+      "surah": 40,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 22
+    }
+  },
+  "566": {
+    "start": {
+      "surah": 40,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 30
+    }
+  },
+  "567": {
+    "start": {
+      "surah": 40,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 37
+    }
+  },
+  "568": {
+    "start": {
+      "surah": 40,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 44
+    }
+  },
+  "569": {
+    "start": {
+      "surah": 40,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 52
+    }
+  },
+  "570": {
+    "start": {
+      "surah": 40,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 59
+    }
+  },
+  "571": {
+    "start": {
+      "surah": 40,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 67
+    }
+  },
+  "572": {
+    "start": {
+      "surah": 40,
+      "ayah": 68
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 74
+    }
+  },
+  "573": {
+    "start": {
+      "surah": 40,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 40,
+      "ayah": 81
+    }
+  },
+  "574": {
+    "start": {
+      "surah": 40,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 4
+    }
+  },
+  "575": {
+    "start": {
+      "surah": 41,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 11
+    }
+  },
+  "576": {
+    "start": {
+      "surah": 41,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 18
+    }
+  },
+  "577": {
+    "start": {
+      "surah": 41,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 26
+    }
+  },
+  "578": {
+    "start": {
+      "surah": 41,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 33
+    }
+  },
+  "579": {
+    "start": {
+      "surah": 41,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 40
+    }
+  },
+  "580": {
+    "start": {
+      "surah": 41,
+      "ayah": 41
+    },
+    "end": {
+      "surah": 41,
+      "ayah": 48
+    }
+  },
+  "581": {
+    "start": {
+      "surah": 41,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 1
+    }
+  },
+  "582": {
+    "start": {
+      "surah": 42,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 8
+    }
+  },
+  "583": {
+    "start": {
+      "surah": 42,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 16
+    }
+  },
+  "584": {
+    "start": {
+      "surah": 42,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 23
+    }
+  },
+  "585": {
+    "start": {
+      "surah": 42,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 30
+    }
+  },
+  "586": {
+    "start": {
+      "surah": 42,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 38
+    }
+  },
+  "587": {
+    "start": {
+      "surah": 42,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 45
+    }
+  },
+  "588": {
+    "start": {
+      "surah": 42,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 42,
+      "ayah": 53
+    }
+  },
+  "589": {
+    "start": {
+      "surah": 43,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 7
+    }
+  },
+  "590": {
+    "start": {
+      "surah": 43,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 14
+    }
+  },
+  "591": {
+    "start": {
+      "surah": 43,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 22
+    }
+  },
+  "592": {
+    "start": {
+      "surah": 43,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 29
+    }
+  },
+  "593": {
+    "start": {
+      "surah": 43,
+      "ayah": 30
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 36
+    }
+  },
+  "594": {
+    "start": {
+      "surah": 43,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 44
+    }
+  },
+  "595": {
+    "start": {
+      "surah": 43,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 51
+    }
+  },
+  "596": {
+    "start": {
+      "surah": 43,
+      "ayah": 52
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 58
+    }
+  },
+  "597": {
+    "start": {
+      "surah": 43,
+      "ayah": 59
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 66
+    }
+  },
+  "598": {
+    "start": {
+      "surah": 43,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 73
+    }
+  },
+  "599": {
+    "start": {
+      "surah": 43,
+      "ayah": 74
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 80
+    }
+  },
+  "600": {
+    "start": {
+      "surah": 43,
+      "ayah": 81
+    },
+    "end": {
+      "surah": 43,
+      "ayah": 88
+    }
+  },
+  "601": {
+    "start": {
+      "surah": 43,
+      "ayah": 89
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 6
+    }
+  },
+  "602": {
+    "start": {
+      "surah": 44,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 13
+    }
+  },
+  "603": {
+    "start": {
+      "surah": 44,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 21
+    }
+  },
+  "604": {
+    "start": {
+      "surah": 44,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 28
+    }
+  },
+  "605": {
+    "start": {
+      "surah": 44,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 36
+    }
+  },
+  "606": {
+    "start": {
+      "surah": 44,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 43
+    }
+  },
+  "607": {
+    "start": {
+      "surah": 44,
+      "ayah": 44
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 50
+    }
+  },
+  "608": {
+    "start": {
+      "surah": 44,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 44,
+      "ayah": 58
+    }
+  },
+  "609": {
+    "start": {
+      "surah": 44,
+      "ayah": 59
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 6
+    }
+  },
+  "610": {
+    "start": {
+      "surah": 45,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 13
+    }
+  },
+  "611": {
+    "start": {
+      "surah": 45,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 21
+    }
+  },
+  "612": {
+    "start": {
+      "surah": 45,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 28
+    }
+  },
+  "613": {
+    "start": {
+      "surah": 45,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 45,
+      "ayah": 35
+    }
+  },
+  "614": {
+    "start": {
+      "surah": 45,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 46,
+      "ayah": 6
+    }
+  },
+  "615": {
+    "start": {
+      "surah": 46,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 46,
+      "ayah": 13
+    }
+  },
+  "616": {
+    "start": {
+      "surah": 46,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 46,
+      "ayah": 20
+    }
+  },
+  "617": {
+    "start": {
+      "surah": 46,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 46,
+      "ayah": 28
+    }
+  },
+  "618": {
+    "start": {
+      "surah": 46,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 46,
+      "ayah": 35
+    }
+  },
+  "619": {
+    "start": {
+      "surah": 47,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 47,
+      "ayah": 7
+    }
+  },
+  "620": {
+    "start": {
+      "surah": 47,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 47,
+      "ayah": 15
+    }
+  },
+  "621": {
+    "start": {
+      "surah": 47,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 47,
+      "ayah": 22
+    }
+  },
+  "622": {
+    "start": {
+      "surah": 47,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 47,
+      "ayah": 30
+    }
+  },
+  "623": {
+    "start": {
+      "surah": 47,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 47,
+      "ayah": 37
+    }
+  },
+  "624": {
+    "start": {
+      "surah": 47,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 48,
+      "ayah": 6
+    }
+  },
+  "625": {
+    "start": {
+      "surah": 48,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 48,
+      "ayah": 14
+    }
+  },
+  "626": {
+    "start": {
+      "surah": 48,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 48,
+      "ayah": 21
+    }
+  },
+  "627": {
+    "start": {
+      "surah": 48,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 48,
+      "ayah": 28
+    }
+  },
+  "628": {
+    "start": {
+      "surah": 48,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 49,
+      "ayah": 7
+    }
+  },
+  "629": {
+    "start": {
+      "surah": 49,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 49,
+      "ayah": 14
+    }
+  },
+  "630": {
+    "start": {
+      "surah": 49,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 3
+    }
+  },
+  "631": {
+    "start": {
+      "surah": 50,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 11
+    }
+  },
+  "632": {
+    "start": {
+      "surah": 50,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 18
+    }
+  },
+  "633": {
+    "start": {
+      "surah": 50,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 25
+    }
+  },
+  "634": {
+    "start": {
+      "surah": 50,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 33
+    }
+  },
+  "635": {
+    "start": {
+      "surah": 50,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 50,
+      "ayah": 40
+    }
+  },
+  "636": {
+    "start": {
+      "surah": 50,
+      "ayah": 41
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 2
+    }
+  },
+  "637": {
+    "start": {
+      "surah": 51,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 10
+    }
+  },
+  "638": {
+    "start": {
+      "surah": 51,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 17
+    }
+  },
+  "639": {
+    "start": {
+      "surah": 51,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 25
+    }
+  },
+  "640": {
+    "start": {
+      "surah": 51,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 32
+    }
+  },
+  "641": {
+    "start": {
+      "surah": 51,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 39
+    }
+  },
+  "642": {
+    "start": {
+      "surah": 51,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 47
+    }
+  },
+  "643": {
+    "start": {
+      "surah": 51,
+      "ayah": 48
+    },
+    "end": {
+      "surah": 51,
+      "ayah": 54
+    }
+  },
+  "644": {
+    "start": {
+      "surah": 51,
+      "ayah": 55
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 1
+    }
+  },
+  "645": {
+    "start": {
+      "surah": 52,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 9
+    }
+  },
+  "646": {
+    "start": {
+      "surah": 52,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 16
+    }
+  },
+  "647": {
+    "start": {
+      "surah": 52,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 23
+    }
+  },
+  "648": {
+    "start": {
+      "surah": 52,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 31
+    }
+  },
+  "649": {
+    "start": {
+      "surah": 52,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 38
+    }
+  },
+  "650": {
+    "start": {
+      "surah": 52,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 52,
+      "ayah": 45
+    }
+  },
+  "651": {
+    "start": {
+      "surah": 52,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 4
+    }
+  },
+  "652": {
+    "start": {
+      "surah": 53,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 11
+    }
+  },
+  "653": {
+    "start": {
+      "surah": 53,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 19
+    }
+  },
+  "654": {
+    "start": {
+      "surah": 53,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 26
+    }
+  },
+  "655": {
+    "start": {
+      "surah": 53,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 33
+    }
+  },
+  "656": {
+    "start": {
+      "surah": 53,
+      "ayah": 34
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 41
+    }
+  },
+  "657": {
+    "start": {
+      "surah": 53,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 48
+    }
+  },
+  "658": {
+    "start": {
+      "surah": 53,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 53,
+      "ayah": 55
+    }
+  },
+  "659": {
+    "start": {
+      "surah": 53,
+      "ayah": 56
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 1
+    }
+  },
+  "660": {
+    "start": {
+      "surah": 54,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 8
+    }
+  },
+  "661": {
+    "start": {
+      "surah": 54,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 15
+    }
+  },
+  "662": {
+    "start": {
+      "surah": 54,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 23
+    }
+  },
+  "663": {
+    "start": {
+      "surah": 54,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 30
+    }
+  },
+  "664": {
+    "start": {
+      "surah": 54,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 37
+    }
+  },
+  "665": {
+    "start": {
+      "surah": 54,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 45
+    }
+  },
+  "666": {
+    "start": {
+      "surah": 54,
+      "ayah": 46
+    },
+    "end": {
+      "surah": 54,
+      "ayah": 52
+    }
+  },
+  "667": {
+    "start": {
+      "surah": 54,
+      "ayah": 53
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 4
+    }
+  },
+  "668": {
+    "start": {
+      "surah": 55,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 12
+    }
+  },
+  "669": {
+    "start": {
+      "surah": 55,
+      "ayah": 13
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 19
+    }
+  },
+  "670": {
+    "start": {
+      "surah": 55,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 27
+    }
+  },
+  "671": {
+    "start": {
+      "surah": 55,
+      "ayah": 28
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 34
+    }
+  },
+  "672": {
+    "start": {
+      "surah": 55,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 41
+    }
+  },
+  "673": {
+    "start": {
+      "surah": 55,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 49
+    }
+  },
+  "674": {
+    "start": {
+      "surah": 55,
+      "ayah": 50
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 56
+    }
+  },
+  "675": {
+    "start": {
+      "surah": 55,
+      "ayah": 57
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 63
+    }
+  },
+  "676": {
+    "start": {
+      "surah": 55,
+      "ayah": 64
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 71
+    }
+  },
+  "677": {
+    "start": {
+      "surah": 55,
+      "ayah": 72
+    },
+    "end": {
+      "surah": 55,
+      "ayah": 78
+    }
+  },
+  "678": {
+    "start": {
+      "surah": 56,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 7
+    }
+  },
+  "679": {
+    "start": {
+      "surah": 56,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 15
+    }
+  },
+  "680": {
+    "start": {
+      "surah": 56,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 22
+    }
+  },
+  "681": {
+    "start": {
+      "surah": 56,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 29
+    }
+  },
+  "682": {
+    "start": {
+      "surah": 56,
+      "ayah": 30
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 37
+    }
+  },
+  "683": {
+    "start": {
+      "surah": 56,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 44
+    }
+  },
+  "684": {
+    "start": {
+      "surah": 56,
+      "ayah": 45
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 51
+    }
+  },
+  "685": {
+    "start": {
+      "surah": 56,
+      "ayah": 52
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 59
+    }
+  },
+  "686": {
+    "start": {
+      "surah": 56,
+      "ayah": 60
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 66
+    }
+  },
+  "687": {
+    "start": {
+      "surah": 56,
+      "ayah": 67
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 74
+    }
+  },
+  "688": {
+    "start": {
+      "surah": 56,
+      "ayah": 75
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 81
+    }
+  },
+  "689": {
+    "start": {
+      "surah": 56,
+      "ayah": 82
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 88
+    }
+  },
+  "690": {
+    "start": {
+      "surah": 56,
+      "ayah": 89
+    },
+    "end": {
+      "surah": 56,
+      "ayah": 96
+    }
+  },
+  "691": {
+    "start": {
+      "surah": 57,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 57,
+      "ayah": 7
+    }
+  },
+  "692": {
+    "start": {
+      "surah": 57,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 57,
+      "ayah": 14
+    }
+  },
+  "693": {
+    "start": {
+      "surah": 57,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 57,
+      "ayah": 22
+    }
+  },
+  "694": {
+    "start": {
+      "surah": 57,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 57,
+      "ayah": 29
+    }
+  },
+  "695": {
+    "start": {
+      "surah": 58,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 58,
+      "ayah": 7
+    }
+  },
+  "696": {
+    "start": {
+      "surah": 58,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 58,
+      "ayah": 15
+    }
+  },
+  "697": {
+    "start": {
+      "surah": 58,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 58,
+      "ayah": 22
+    }
+  },
+  "698": {
+    "start": {
+      "surah": 59,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 59,
+      "ayah": 7
+    }
+  },
+  "699": {
+    "start": {
+      "surah": 59,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 59,
+      "ayah": 15
+    }
+  },
+  "700": {
+    "start": {
+      "surah": 59,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 59,
+      "ayah": 22
+    }
+  },
+  "701": {
+    "start": {
+      "surah": 59,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 60,
+      "ayah": 5
+    }
+  },
+  "702": {
+    "start": {
+      "surah": 60,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 60,
+      "ayah": 13
+    }
+  },
+  "703": {
+    "start": {
+      "surah": 61,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 61,
+      "ayah": 7
+    }
+  },
+  "704": {
+    "start": {
+      "surah": 61,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 62,
+      "ayah": 1
+    }
+  },
+  "705": {
+    "start": {
+      "surah": 62,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 62,
+      "ayah": 8
+    }
+  },
+  "706": {
+    "start": {
+      "surah": 62,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 63,
+      "ayah": 4
+    }
+  },
+  "707": {
+    "start": {
+      "surah": 63,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 64,
+      "ayah": 1
+    }
+  },
+  "708": {
+    "start": {
+      "surah": 64,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 64,
+      "ayah": 8
+    }
+  },
+  "709": {
+    "start": {
+      "surah": 64,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 64,
+      "ayah": 15
+    }
+  },
+  "710": {
+    "start": {
+      "surah": 64,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 65,
+      "ayah": 5
+    }
+  },
+  "711": {
+    "start": {
+      "surah": 65,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 65,
+      "ayah": 12
+    }
+  },
+  "712": {
+    "start": {
+      "surah": 66,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 66,
+      "ayah": 7
+    }
+  },
+  "713": {
+    "start": {
+      "surah": 66,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 67,
+      "ayah": 3
+    }
+  },
+  "714": {
+    "start": {
+      "surah": 67,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 67,
+      "ayah": 10
+    }
+  },
+  "715": {
+    "start": {
+      "surah": 67,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 67,
+      "ayah": 17
+    }
+  },
+  "716": {
+    "start": {
+      "surah": 67,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 67,
+      "ayah": 25
+    }
+  },
+  "717": {
+    "start": {
+      "surah": 67,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 2
+    }
+  },
+  "718": {
+    "start": {
+      "surah": 68,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 10
+    }
+  },
+  "719": {
+    "start": {
+      "surah": 68,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 17
+    }
+  },
+  "720": {
+    "start": {
+      "surah": 68,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 24
+    }
+  },
+  "721": {
+    "start": {
+      "surah": 68,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 32
+    }
+  },
+  "722": {
+    "start": {
+      "surah": 68,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 39
+    }
+  },
+  "723": {
+    "start": {
+      "surah": 68,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 68,
+      "ayah": 46
+    }
+  },
+  "724": {
+    "start": {
+      "surah": 68,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 2
+    }
+  },
+  "725": {
+    "start": {
+      "surah": 69,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 9
+    }
+  },
+  "726": {
+    "start": {
+      "surah": 69,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 16
+    }
+  },
+  "727": {
+    "start": {
+      "surah": 69,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 24
+    }
+  },
+  "728": {
+    "start": {
+      "surah": 69,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 31
+    }
+  },
+  "729": {
+    "start": {
+      "surah": 69,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 38
+    }
+  },
+  "730": {
+    "start": {
+      "surah": 69,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 69,
+      "ayah": 46
+    }
+  },
+  "731": {
+    "start": {
+      "surah": 69,
+      "ayah": 47
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 1
+    }
+  },
+  "732": {
+    "start": {
+      "surah": 70,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 8
+    }
+  },
+  "733": {
+    "start": {
+      "surah": 70,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 16
+    }
+  },
+  "734": {
+    "start": {
+      "surah": 70,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 23
+    }
+  },
+  "735": {
+    "start": {
+      "surah": 70,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 31
+    }
+  },
+  "736": {
+    "start": {
+      "surah": 70,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 70,
+      "ayah": 38
+    }
+  },
+  "737": {
+    "start": {
+      "surah": 70,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 71,
+      "ayah": 1
+    }
+  },
+  "738": {
+    "start": {
+      "surah": 71,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 71,
+      "ayah": 9
+    }
+  },
+  "739": {
+    "start": {
+      "surah": 71,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 71,
+      "ayah": 16
+    }
+  },
+  "740": {
+    "start": {
+      "surah": 71,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 71,
+      "ayah": 23
+    }
+  },
+  "741": {
+    "start": {
+      "surah": 71,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 72,
+      "ayah": 3
+    }
+  },
+  "742": {
+    "start": {
+      "surah": 72,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 72,
+      "ayah": 10
+    }
+  },
+  "743": {
+    "start": {
+      "surah": 72,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 72,
+      "ayah": 17
+    }
+  },
+  "744": {
+    "start": {
+      "surah": 72,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 72,
+      "ayah": 25
+    }
+  },
+  "745": {
+    "start": {
+      "surah": 72,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 73,
+      "ayah": 4
+    }
+  },
+  "746": {
+    "start": {
+      "surah": 73,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 73,
+      "ayah": 11
+    }
+  },
+  "747": {
+    "start": {
+      "surah": 73,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 73,
+      "ayah": 19
+    }
+  },
+  "748": {
+    "start": {
+      "surah": 73,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 6
+    }
+  },
+  "749": {
+    "start": {
+      "surah": 74,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 13
+    }
+  },
+  "750": {
+    "start": {
+      "surah": 74,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 21
+    }
+  },
+  "751": {
+    "start": {
+      "surah": 74,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 28
+    }
+  },
+  "752": {
+    "start": {
+      "surah": 74,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 36
+    }
+  },
+  "753": {
+    "start": {
+      "surah": 74,
+      "ayah": 37
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 43
+    }
+  },
+  "754": {
+    "start": {
+      "surah": 74,
+      "ayah": 44
+    },
+    "end": {
+      "surah": 74,
+      "ayah": 50
+    }
+  },
+  "755": {
+    "start": {
+      "surah": 74,
+      "ayah": 51
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 2
+    }
+  },
+  "756": {
+    "start": {
+      "surah": 75,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 9
+    }
+  },
+  "757": {
+    "start": {
+      "surah": 75,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 16
+    }
+  },
+  "758": {
+    "start": {
+      "surah": 75,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 24
+    }
+  },
+  "759": {
+    "start": {
+      "surah": 75,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 31
+    }
+  },
+  "760": {
+    "start": {
+      "surah": 75,
+      "ayah": 32
+    },
+    "end": {
+      "surah": 75,
+      "ayah": 38
+    }
+  },
+  "761": {
+    "start": {
+      "surah": 75,
+      "ayah": 39
+    },
+    "end": {
+      "surah": 76,
+      "ayah": 6
+    }
+  },
+  "762": {
+    "start": {
+      "surah": 76,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 76,
+      "ayah": 13
+    }
+  },
+  "763": {
+    "start": {
+      "surah": 76,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 76,
+      "ayah": 20
+    }
+  },
+  "764": {
+    "start": {
+      "surah": 76,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 76,
+      "ayah": 28
+    }
+  },
+  "765": {
+    "start": {
+      "surah": 76,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 4
+    }
+  },
+  "766": {
+    "start": {
+      "surah": 77,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 11
+    }
+  },
+  "767": {
+    "start": {
+      "surah": 77,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 19
+    }
+  },
+  "768": {
+    "start": {
+      "surah": 77,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 26
+    }
+  },
+  "769": {
+    "start": {
+      "surah": 77,
+      "ayah": 27
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 34
+    }
+  },
+  "770": {
+    "start": {
+      "surah": 77,
+      "ayah": 35
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 41
+    }
+  },
+  "771": {
+    "start": {
+      "surah": 77,
+      "ayah": 42
+    },
+    "end": {
+      "surah": 77,
+      "ayah": 48
+    }
+  },
+  "772": {
+    "start": {
+      "surah": 77,
+      "ayah": 49
+    },
+    "end": {
+      "surah": 78,
+      "ayah": 6
+    }
+  },
+  "773": {
+    "start": {
+      "surah": 78,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 78,
+      "ayah": 13
+    }
+  },
+  "774": {
+    "start": {
+      "surah": 78,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 78,
+      "ayah": 20
+    }
+  },
+  "775": {
+    "start": {
+      "surah": 78,
+      "ayah": 21
+    },
+    "end": {
+      "surah": 78,
+      "ayah": 28
+    }
+  },
+  "776": {
+    "start": {
+      "surah": 78,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 78,
+      "ayah": 35
+    }
+  },
+  "777": {
+    "start": {
+      "surah": 78,
+      "ayah": 36
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 2
+    }
+  },
+  "778": {
+    "start": {
+      "surah": 79,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 10
+    }
+  },
+  "779": {
+    "start": {
+      "surah": 79,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 17
+    }
+  },
+  "780": {
+    "start": {
+      "surah": 79,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 24
+    }
+  },
+  "781": {
+    "start": {
+      "surah": 79,
+      "ayah": 25
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 32
+    }
+  },
+  "782": {
+    "start": {
+      "surah": 79,
+      "ayah": 33
+    },
+    "end": {
+      "surah": 79,
+      "ayah": 39
+    }
+  },
+  "783": {
+    "start": {
+      "surah": 79,
+      "ayah": 40
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 1
+    }
+  },
+  "784": {
+    "start": {
+      "surah": 80,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 8
+    }
+  },
+  "785": {
+    "start": {
+      "surah": 80,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 15
+    }
+  },
+  "786": {
+    "start": {
+      "surah": 80,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 23
+    }
+  },
+  "787": {
+    "start": {
+      "surah": 80,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 30
+    }
+  },
+  "788": {
+    "start": {
+      "surah": 80,
+      "ayah": 31
+    },
+    "end": {
+      "surah": 80,
+      "ayah": 37
+    }
+  },
+  "789": {
+    "start": {
+      "surah": 80,
+      "ayah": 38
+    },
+    "end": {
+      "surah": 81,
+      "ayah": 3
+    }
+  },
+  "790": {
+    "start": {
+      "surah": 81,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 81,
+      "ayah": 10
+    }
+  },
+  "791": {
+    "start": {
+      "surah": 81,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 81,
+      "ayah": 17
+    }
+  },
+  "792": {
+    "start": {
+      "surah": 81,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 81,
+      "ayah": 25
+    }
+  },
+  "793": {
+    "start": {
+      "surah": 81,
+      "ayah": 26
+    },
+    "end": {
+      "surah": 82,
+      "ayah": 3
+    }
+  },
+  "794": {
+    "start": {
+      "surah": 82,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 82,
+      "ayah": 10
+    }
+  },
+  "795": {
+    "start": {
+      "surah": 82,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 82,
+      "ayah": 18
+    }
+  },
+  "796": {
+    "start": {
+      "surah": 82,
+      "ayah": 19
+    },
+    "end": {
+      "surah": 83,
+      "ayah": 6
+    }
+  },
+  "797": {
+    "start": {
+      "surah": 83,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 83,
+      "ayah": 13
+    }
+  },
+  "798": {
+    "start": {
+      "surah": 83,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 83,
+      "ayah": 21
+    }
+  },
+  "799": {
+    "start": {
+      "surah": 83,
+      "ayah": 22
+    },
+    "end": {
+      "surah": 83,
+      "ayah": 28
+    }
+  },
+  "800": {
+    "start": {
+      "surah": 83,
+      "ayah": 29
+    },
+    "end": {
+      "surah": 83,
+      "ayah": 36
+    }
+  },
+  "801": {
+    "start": {
+      "surah": 84,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 84,
+      "ayah": 7
+    }
+  },
+  "802": {
+    "start": {
+      "surah": 84,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 84,
+      "ayah": 14
+    }
+  },
+  "803": {
+    "start": {
+      "surah": 84,
+      "ayah": 15
+    },
+    "end": {
+      "surah": 84,
+      "ayah": 22
+    }
+  },
+  "804": {
+    "start": {
+      "surah": 84,
+      "ayah": 23
+    },
+    "end": {
+      "surah": 85,
+      "ayah": 4
+    }
+  },
+  "805": {
+    "start": {
+      "surah": 85,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 85,
+      "ayah": 11
+    }
+  },
+  "806": {
+    "start": {
+      "surah": 85,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 85,
+      "ayah": 19
+    }
+  },
+  "807": {
+    "start": {
+      "surah": 85,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 86,
+      "ayah": 4
+    }
+  },
+  "808": {
+    "start": {
+      "surah": 86,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 86,
+      "ayah": 11
+    }
+  },
+  "809": {
+    "start": {
+      "surah": 86,
+      "ayah": 12
+    },
+    "end": {
+      "surah": 87,
+      "ayah": 2
+    }
+  },
+  "810": {
+    "start": {
+      "surah": 87,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 87,
+      "ayah": 9
+    }
+  },
+  "811": {
+    "start": {
+      "surah": 87,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 87,
+      "ayah": 16
+    }
+  },
+  "812": {
+    "start": {
+      "surah": 87,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 88,
+      "ayah": 5
+    }
+  },
+  "813": {
+    "start": {
+      "surah": 88,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 88,
+      "ayah": 12
+    }
+  },
+  "814": {
+    "start": {
+      "surah": 88,
+      "ayah": 13
+    },
+    "end": {
+      "surah": 88,
+      "ayah": 19
+    }
+  },
+  "815": {
+    "start": {
+      "surah": 88,
+      "ayah": 20
+    },
+    "end": {
+      "surah": 89,
+      "ayah": 1
+    }
+  },
+  "816": {
+    "start": {
+      "surah": 89,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 89,
+      "ayah": 8
+    }
+  },
+  "817": {
+    "start": {
+      "surah": 89,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 89,
+      "ayah": 16
+    }
+  },
+  "818": {
+    "start": {
+      "surah": 89,
+      "ayah": 17
+    },
+    "end": {
+      "surah": 89,
+      "ayah": 23
+    }
+  },
+  "819": {
+    "start": {
+      "surah": 89,
+      "ayah": 24
+    },
+    "end": {
+      "surah": 89,
+      "ayah": 30
+    }
+  },
+  "820": {
+    "start": {
+      "surah": 90,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 90,
+      "ayah": 8
+    }
+  },
+  "821": {
+    "start": {
+      "surah": 90,
+      "ayah": 9
+    },
+    "end": {
+      "surah": 90,
+      "ayah": 15
+    }
+  },
+  "822": {
+    "start": {
+      "surah": 90,
+      "ayah": 16
+    },
+    "end": {
+      "surah": 91,
+      "ayah": 2
+    }
+  },
+  "823": {
+    "start": {
+      "surah": 91,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 91,
+      "ayah": 10
+    }
+  },
+  "824": {
+    "start": {
+      "surah": 91,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 92,
+      "ayah": 2
+    }
+  },
+  "825": {
+    "start": {
+      "surah": 92,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 92,
+      "ayah": 9
+    }
+  },
+  "826": {
+    "start": {
+      "surah": 92,
+      "ayah": 10
+    },
+    "end": {
+      "surah": 92,
+      "ayah": 17
+    }
+  },
+  "827": {
+    "start": {
+      "surah": 92,
+      "ayah": 18
+    },
+    "end": {
+      "surah": 93,
+      "ayah": 3
+    }
+  },
+  "828": {
+    "start": {
+      "surah": 93,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 93,
+      "ayah": 10
+    }
+  },
+  "829": {
+    "start": {
+      "surah": 93,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 94,
+      "ayah": 7
+    }
+  },
+  "830": {
+    "start": {
+      "surah": 94,
+      "ayah": 8
+    },
+    "end": {
+      "surah": 95,
+      "ayah": 6
+    }
+  },
+  "831": {
+    "start": {
+      "surah": 95,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 96,
+      "ayah": 5
+    }
+  },
+  "832": {
+    "start": {
+      "surah": 96,
+      "ayah": 6
+    },
+    "end": {
+      "surah": 96,
+      "ayah": 13
+    }
+  },
+  "833": {
+    "start": {
+      "surah": 96,
+      "ayah": 14
+    },
+    "end": {
+      "surah": 97,
+      "ayah": 1
+    }
+  },
+  "834": {
+    "start": {
+      "surah": 97,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 98,
+      "ayah": 4
+    }
+  },
+  "835": {
+    "start": {
+      "surah": 98,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 99,
+      "ayah": 3
+    }
+  },
+  "836": {
+    "start": {
+      "surah": 99,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 100,
+      "ayah": 2
+    }
+  },
+  "837": {
+    "start": {
+      "surah": 100,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 100,
+      "ayah": 10
+    }
+  },
+  "838": {
+    "start": {
+      "surah": 100,
+      "ayah": 11
+    },
+    "end": {
+      "surah": 101,
+      "ayah": 6
+    }
+  },
+  "839": {
+    "start": {
+      "surah": 101,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 102,
+      "ayah": 2
+    }
+  },
+  "840": {
+    "start": {
+      "surah": 102,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 103,
+      "ayah": 2
+    }
+  },
+  "841": {
+    "start": {
+      "surah": 103,
+      "ayah": 3
+    },
+    "end": {
+      "surah": 104,
+      "ayah": 6
+    }
+  },
+  "842": {
+    "start": {
+      "surah": 104,
+      "ayah": 7
+    },
+    "end": {
+      "surah": 105,
+      "ayah": 4
+    }
+  },
+  "843": {
+    "start": {
+      "surah": 105,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 107,
+      "ayah": 3
+    }
+  },
+  "844": {
+    "start": {
+      "surah": 107,
+      "ayah": 4
+    },
+    "end": {
+      "surah": 108,
+      "ayah": 3
+    }
+  },
+  "845": {
+    "start": {
+      "surah": 109,
+      "ayah": 1
+    },
+    "end": {
+      "surah": 110,
+      "ayah": 1
+    }
+  },
+  "846": {
+    "start": {
+      "surah": 110,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 112,
+      "ayah": 1
+    }
+  },
+  "847": {
+    "start": {
+      "surah": 112,
+      "ayah": 2
+    },
+    "end": {
+      "surah": 113,
+      "ayah": 4
+    }
+  },
+  "848": {
+    "start": {
+      "surah": 113,
+      "ayah": 5
+    },
+    "end": {
+      "surah": 114,
+      "ayah": 6
+    }
+  }
+}

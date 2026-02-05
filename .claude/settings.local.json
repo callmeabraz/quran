@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:qul.tarteel.ai)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.quran.com)",
+      "Bash(curl:*)",
+      "Bash(cd:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
